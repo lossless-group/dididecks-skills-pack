@@ -29,7 +29,7 @@ be written from a real run.
 | Skill | Use it when | Try saying |
 |---|---|---|
 | [`crawl-fetch-ingest`](./skills/crawl-fetch-ingest/) | You need the team, portfolio, headshots and logos | "Pull the team and portfolio from their site" |
-| [`market-capture-analysis`](./skills/market-capture-analysis/) | The market slide has to say how big it can get | "What happens at 5% penetration?" |
+| [`market-capture-analysis`](./skills/market-capture-analysis/) | The market slide needs a number an investor can check | "What's the TAM?" |
 | [`timeline-scenario-analysis`](./skills/timeline-scenario-analysis/) | Growth has to say how fast it gets there | "How long until $100M?" |
 | [`competitive-analysis`](./skills/competitive-analysis/) | The competition slide needs an honest map | "Who are the competitors?" |
 | [`overlay-svg-text`](./skills/overlay-svg-text/) | A hero or share image needs a title on it | "Add a title to the banner" |
