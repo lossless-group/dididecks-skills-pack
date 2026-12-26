@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.env
+.env.local
+
+# crawl-fetch-ingest saves fetched pages and API responses beside itself.
+**/cache/

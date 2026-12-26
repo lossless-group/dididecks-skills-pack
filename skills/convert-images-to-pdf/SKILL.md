@@ -13,7 +13,7 @@ description: Turn a folder of slide images (macOS screenshots of a DocSend or Dr
 ## Run it
 
 ```bash
-S=~/code/lossless-monorepo/context-v/agent-skills/convert-images-to-pdf/scripts
+S=~/.claude/skills/convert-images-to-pdf/scripts   # or the scripts/ folder beside this file
 uv run --script $S/images-to-pdf.py <folder> -o <deck>.pdf --dry-run   # check the page order first
 uv run --script $S/images-to-pdf.py <folder> -o <deck>.pdf
 # window captures with browser chrome: measure the slide box, then crop to it

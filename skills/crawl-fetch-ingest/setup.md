@@ -99,18 +99,18 @@ The skill writes raw API responses to:
 
 Auto-created on first use. Hash is `sha1(input).slice(0, 16)` where `input` is the URL (Firecrawl, Jina, OG) or the query string (Tavily). To force re-fetch for a firm: `rm -rf ~/.claude/skills/crawl-fetch-ingest/cache/{firm-slug}/`.
 
-## 6. Symlink (already done at scaffold time)
+## 6. Symlink
 
 ```bash
-ln -s /Users/mpstaton/code/lossless-monorepo/context-v/skills/crawl-fetch-ingest \
+ln -s <path-to>/dididecks-skills-pack/skills/crawl-fetch-ingest \
       ~/.claude/skills/crawl-fetch-ingest
 ```
 
-If the symlink is missing, recreate it. The skill source of truth is the `context-v/skills/` repo; `~/.claude/skills/` is just where Claude looks.
+If the symlink is missing, recreate it. The skill source of truth is the `dididecks-skills-pack` repo; `~/.claude/skills/` is just where Claude looks.
 
 ## 7. New machine checklist
 
-1. Clone `context-v` repo (with submodules)
+1. Clone `dididecks-skills-pack`
 2. Create `~/.secrets` with the env vars (chmod 600)
 3. Add `[ -f ~/.secrets ] && source ~/.secrets` to `~/.zshenv`
 4. Run the two `claude mcp add` commands above
