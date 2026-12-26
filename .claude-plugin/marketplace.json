@@ -1,0 +1,11 @@
+{
+  "name": "dididecks-skills-pack",
+  "owner": { "name": "The Lossless Group", "url": "https://lossless.group" },
+  "plugins": [
+    {
+      "name": "dididecks",
+      "source": "./",
+      "description": "Build due-diligence-grade slide decks as code with DidiDecks."
+    }
+  ]
+}

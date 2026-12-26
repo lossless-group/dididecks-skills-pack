@@ -1,0 +1,8 @@
+{
+  "name": "dididecks",
+  "version": "0.1.0",
+  "description": "Skills for building due-diligence-grade slide decks as code with DidiDecks: set up a client workspace, remake a source deck, and iterate slide by slide.",
+  "author": { "name": "The Lossless Group", "url": "https://lossless.group" },
+  "homepage": "https://github.com/lossless-group/dididecks-skills-pack",
+  "repository": "https://github.com/lossless-group/dididecks-skills-pack"
+}

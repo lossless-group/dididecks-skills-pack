@@ -14,7 +14,7 @@ A new dididecks-ai client engagement is currently a hand-rolled sequence: clone 
 Its trajectory:
 
 1. **Today — a local CLI-shaped workflow.** A maintainer (Michael, mostly) walks the phases with this skill loaded as a checklist. Each phase produces files committed inside the new submodule.
-2. **Soon — a chat-surface workflow.** As `dididecks-ai` evolves toward the cloud-workspace described in [[../../explorations/Bridging-PLG-Self-Serve-with-Previous-Approach]] and [[../../specs/Cloud-Workspace-for-Dididecks]], this skill becomes the contract that a self-serve user's "create a deck site" flow executes against. The user's chat ("I want a deck site for Acme Co; here's their URL") triggers the equivalent of this skill.
+2. **Soon — a chat-surface workflow.** As `dididecks-ai` evolves toward the cloud-workspace described in `context-v/explorations/Bridging-PLG-Self-Serve-with-Previous-Approach.md` (in `dididecks-ai`) and `context-v/specs/Cloud-Workspace-for-Dididecks.md` (in `dididecks-ai`), this skill becomes the contract that a self-serve user's "create a deck site" flow executes against. The user's chat ("I want a deck site for Acme Co; here's their URL") triggers the equivalent of this skill.
 3. **Long-term — the agent-emits-component pattern.** Per the bridging exploration, slide content becomes spec rows in Postgres that an agent reads/writes; this skill emits the *skeleton* and a publish step does the rest.
 
 The skill is authored as a checklist of phases that are stable across all three trajectories. The difference between trajectories is **who runs the checklist** (maintainer / chat agent / server-side job), not what's on it.
@@ -65,7 +65,7 @@ Each phase produces named files and a clear "done" condition. Substantive bodies
 ### Phase 0 — Decide the slug and scope  [awaits first run]
 
 - Slug convention: `<client-shortname>-decks` (e.g., `lossless-decks`, `podium-decks`)
-- Decide: native workspace, cloud workspace (per [[../../specs/Cloud-Workspace-for-Dididecks]]), or both
+- Decide: native workspace, cloud workspace (per `context-v/specs/Cloud-Workspace-for-Dididecks.md` (in `dididecks-ai`)), or both
 - Decide: which branch tier (development / main / master) — matches parent per `pseudomonorepos` branch-alignment
 
 ### Phase 1 — Scaffold the submodule  [awaits first run]
@@ -101,13 +101,13 @@ See the *Tailwind brand-token wiring* section below for the full discipline; the
 
 ### Phase 4 — Connect the substantiation corpus  [awaits first run]
 
-- Per `[[../../models/Substantiation-Corpus-Data-Model]]`
+- Per ``context-v/models/Substantiation-Corpus-Data-Model.md` (in `dididecks-ai`)`
 - Decide: filesystem-anchored (`<client>/corpus/`, gitignored) or object-storage-anchored (MinIO / R2 per the bridging exploration)
 - For the Lossless-Group trigger: this is itself a discovery — where does *our own* substantiation corpus live?
 
 ### Phase 5 — Seed the data layer  [awaits first run]
 
-- Per the three-layout convention in `[[../../models/README]]` — pick single-firm-anchored / multi-investor / flat operating-company
+- Per the three-layout convention in ``context-v/models/README.md` (in `dididecks-ai`)` — pick single-firm-anchored / multi-investor / flat operating-company
 - Seed minimal Person + Company records to verify the discovery globs render
 - For the Lossless-Group trigger: flat operating-company layout (Lossless IS the firm)
 
@@ -240,22 +240,22 @@ The first run of this skill will fill in the **[awaits first run]** sections by 
 
 ## Sibling skills this skill composes
 
-- [[../pseudomonorepos/SKILL]] — submodule scaffolding, `.gitmodules` discipline, branch-tier alignment
-- [[../loops/maintain-design-md/SKILL]] — `DESIGN.md` authoring per Google Stitch spec + Lossless extensions
-- [[../theme-system/SKILL]] — two-tier tokens, three-mode (light/dark/vibrant) contract
-- [[../crawl-fetch-ingest/SKILL]] — Mode A website-parse for branding import
-- [[../generate-consistent-og-images/SKILL]] — share imagery scaffold
-- [[../overlay-svg-text/SKILL]] — branded SVG overlays on top of generated OG
-- [[../deck-iteration-workflow/SKILL]] — picks up at Phase 6; this skill hands off to it
-- [[../context-vigilance/SKILL]] — for the new submodule's own `context-v/` discipline
-- [[../changelog-conventions/SKILL]] — for the new submodule's `changelog/` directory
+- `pseudomonorepos` — submodule scaffolding, `.gitmodules` discipline, branch-tier alignment
+- `maintain-design-md` — `DESIGN.md` authoring per Google Stitch spec + Lossless extensions
+- `theme-system` — two-tier tokens, three-mode (light/dark/vibrant) contract
+- `crawl-fetch-ingest` — Mode A website-parse for branding import
+- `generate-consistent-og-images` — share imagery scaffold
+- `overlay-svg-text` — branded SVG overlays on top of generated OG
+- `deck-iteration-workflow` — picks up at Phase 6; this skill hands off to it
+- `context-vigilance` — for the new submodule's own `context-v/` discipline
+- `changelog-conventions` — for the new submodule's `changelog/` directory
 
 ## Specs this skill implements against
 
-- [[../../specs/Dididecks-AI-Slide-Decks-as-Code]] — the parent OS spec
-- [[../../specs/Cloud-Workspace-for-Dididecks]] — the cloud-mode equivalent flow (stub, waiting on decisions)
-- [[../../explorations/Bridging-PLG-Self-Serve-with-Previous-Approach]] — the PLG-vs-DD-grade fork that determines whether this skill runs as CLI checklist (DD-grade) or chat-surface flow (PLG)
-- [[../../models/README]] — the data-model layouts this skill seeds against
+- `context-v/specs/Dididecks-AI-Slide-Decks-as-Code.md` (in `dididecks-ai`) — the parent OS spec
+- `context-v/specs/Cloud-Workspace-for-Dididecks.md` (in `dididecks-ai`) — the cloud-mode equivalent flow (stub, waiting on decisions)
+- `context-v/explorations/Bridging-PLG-Self-Serve-with-Previous-Approach.md` (in `dididecks-ai`) — the PLG-vs-DD-grade fork that determines whether this skill runs as CLI checklist (DD-grade) or chat-surface flow (PLG)
+- `context-v/models/README.md` (in `dididecks-ai`) — the data-model layouts this skill seeds against
 
 ## Status discipline
 
@@ -266,7 +266,7 @@ The first run of this skill will fill in the **[awaits first run]** sections by 
 
 ## See also
 
-- `../README.md` — index of all skills in this directory (add this skill to the table)
-- `../../specs/Dididecks-AI-Slide-Decks-as-Code.md` — the deck-OS spec
-- `../../explorations/Bridging-PLG-Self-Serve-with-Previous-Approach.md` — the architectural fork this skill straddles
+- The pack's `README.md` — index of its skills
+- `context-v/specs/Dididecks-AI-Slide-Decks-as-Code.md` (in `dididecks-ai`) — the deck-OS spec
+- `context-v/explorations/Bridging-PLG-Self-Serve-with-Previous-Approach.md` (in `dididecks-ai`) — the architectural fork this skill straddles
 - The four reference client-sites: `client-sites/calmstorm-decks` (single-firm-anchored), `client-sites/chroma-decks` (multi-investor), `client-sites/humain-vc-decks` (flat operating-company), `client-sites/reach-edu-hub` (education-sector precedent)
